@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador Cliker</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/cliker.js" defer></script>
+</head>
+<body>
+
+    <main>
+        <h1>¡Contador de clikcs!</h1>
+        <p><strong>Total de clicks</strong></p>
+        <p>
+            <span id="contador"></span>
+        </p>
+        <form>
+            <input 
+                type="submit"
+                value="¡Click!"
+                id="aumentar"
+            >
+        </form>
+        <form>
+            <label for="volver">¿Volver a empezar?</label>
+            <br>
+            <input 
+                type="submit"
+                value="Si"
+                id="volver"
+            >
+        </form>
+        <div>
+            <h2>Logros</h2>
+            <div id="logros"></div>
+        </div>
+    </main>
+
+</body>
+</html>
